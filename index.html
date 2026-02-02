@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Dosa Love 💛</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+}
+
+body{
+  background:linear-gradient(135deg,#ffe6ec,#fff6d6);
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.page{
+  width:350px;
+  height:550px;
+  background:white;
+  border-radius:25px;
+  box-shadow:0 20px 40px rgba(0,0,0,.2);
+  overflow:hidden;
+  position:relative;
+}
+
+.screen{
+  width:100%;
+  height:100%;
+  position:absolute;
+  top:0;
+  left:0;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  transition:.8s;
+}
+
+#screen2{ left:100%; }
+
+h1{
+  color:#ff7aa2;
+  margin-bottom:15px;
+}
+
+.dosa{
+  width:260px;
+  height:80px;
+  background:linear-gradient(#d89c42,#f3c36b);
+  border-radius:50px;
+  position:relative;
+  margin:30px 0;
+  animation:float 3s infinite ease-in-out;
+}
+
+.face{
+  position:absolute;
+  width:100%;
+  text-align:center;
+  top:18px;
+}
+
+.eye{
+  display:inline-block;
+  width:12px;
+  height:12px;
+  background:black;
+  border-radius:50%;
+  margin:0 18px;
+}
+
+.blush{
+  position:absolute;
+  width:12px;
+  height:8px;
+  background:pink;
+  border-radius:50%;
+  top:28px;
+}
+
+.b1{ left:80px;}
+.b2{ right:80px;}
+
+.btns button{
+  margin:8px;
+  padding:10px 22px;
+  border:none;
+  border-radius:20px;
+  background:#ff7aa2;
+  color:white;
+  cursor:pointer;
+  transition:.3s;
+}
+
+.btns button:hover{
+  transform:scale(1.1);
+  background:#ff4f87;
+}
+
+@keyframes float{
+  0%{transform:translateY(0);}
+  50%{transform:translateY(-10px);}
+  100%{transform:translateY(0);}
+}
+
+.letter{
+  padding:25px;
+  text-align:center;
+}
+
+.hello{
+  width:120px;
+  margin-top:15px;
+  animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-15px);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="page">
+
+  <!-- SCREEN 1 -->
+  <div class="screen" id="screen1">
+    <h1>How was the dosa? 🥞</h1>
+
+    <div class="dosa">
+      <div class="face">
+        <span class="eye"></span>
+        <span class="eye"></span>
+      </div>
+      <div class="blush b1"></div>
+      <div class="blush b2"></div>
+    </div>
+
+    <div class="btns">
+      <button onclick="next()">Yum 😋</button>
+      <button onclick="next()">Good 😊</button>
+      <button onclick="next()">Bad 😜</button>
+    </div>
+  </div>
+
+  <!-- SCREEN 2 -->
+  <div class="screen" id="screen2">
+    <h1>For You 💌</h1>
+
+    <div class="letter">
+      <p>
+        I love feeding you with all my heart 🥺💛  
+        Every bite you take makes me smile more.  
+        You're my favorite person to cook for forever.
+      </p>
+    </div>
+
+    <img class="hello" src="https://i.imgur.com/0XKzn5Q.png">
+  </div>
+
+</div>
+
+<script>
+function next(){
+  document.getElementById("screen1").style.left="-100%";
+  document.getElementById("screen2").style.left="0";
+}
+</script>
+
+</body>
+</html>
